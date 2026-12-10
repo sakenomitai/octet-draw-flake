@@ -18,7 +18,7 @@ inputs.octet-draw = {
 };
 ```
 
-### Via module
+### As a module
 ```nix
 imports = [ inputs.octet-draw.nixosModules.default ];
 programs.octet-draw.enable = true;
