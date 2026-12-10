@@ -2,7 +2,7 @@
 
 Nix flake for [Octet Draw](https://github.com/SamChemMan/Octet-Draw) (x86_64-linux).
 
-It repackages the official prebuilt `.deb` from the GitHub release.
+It repackages the official prebuilt `.deb` from the GitHub release. Automatically updates once a day.
 
 ## Try it
 ```
