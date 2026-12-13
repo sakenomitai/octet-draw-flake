@@ -4,6 +4,8 @@ Nix flake for [Octet Draw](https://github.com/SamChemMan/Octet-Draw) (x86_64-lin
 
 It repackages the official prebuilt `.deb` from the GitHub release. Automatically updates once a day.
 
+NOTE: The repo has been taken down due to legal threats. Probably from ChemDraw. Fuck ChemDraw.
+
 ## Try it
 ```
 nix run github:sakenomitai/octet-draw-flake
